@@ -47,7 +47,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-<img width="1403" height="1213" alt="WhatsApp Image 2026-11-30 at 11 42 31 PM" src="https://github.com/user-attachments/assets/e4757ca0-98cc-497e-b59e-c1d8483f81f9" />
+![Uploading WhatsApp Image 2026-11-30 at 11.50.41 PM.jpeg…]()
 
 
 **Figure 1:** LVDT – construction and circuit diagram
@@ -100,9 +100,10 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
+<img width="1516" height="1600" alt="WhatsApp Image 2026-11-30 at 11 50 42 PM" src="https://github.com/user-attachments/assets/07c939a4-1d8e-4eb2-9376-b59450465d21" />
+<img width="1120" height="1600" alt="WhatsApp Image 2026-11-30 at 11 50 41 PM (1)" src="https://github.com/user-attachments/assets/6e460313-5377-4156-9194-d4460dd185bf" />
 
-<img width="1471" height="1600" alt="WhatsApp Image 2026-11-30 at 11 42 32 PM" src="https://github.com/user-attachments/assets/2da19cf3-959a-4ef8-af2d-31769ed26490" />
-<img width="978" height="1600" alt="WhatsApp Image 2026-11-30 at 11 42 32 PM (1)" src="https://github.com/user-attachments/assets/f83a2fd3-4249-426a-a54c-ee7381503734" />
+
 
 **Figure 4:** LVDT characteristics
 
